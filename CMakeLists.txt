@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.24)
 
-project(airbrake_sim LANGUAGES CXX)
+project(airbrake_sim LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -15,6 +15,10 @@ add_library(airbrake_core
     src/apogee_predictor.cpp
     src/deployment_controller.cpp
 )
+
+add_subdirectory(pybind11)
+
+pybind11_add_module(controller deployment_controller.cpp)
 
 target_include_directories(airbrake_core
     PUBLIC include
