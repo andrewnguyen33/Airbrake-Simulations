@@ -72,10 +72,10 @@ int main(int argc, char* argv[]) {
         airbrake::RocketState state{
             .tilt_from_vertical_deg = 10.0,
             .time_s = 0.0,
-            .pressure_pa = 83047.0,
-            .altitude_m = 996.515,
-            .temperature_k = 317.30,
-            .vertical_velocity_mps = 200.27
+            .pressure_pa = 86515.38,
+            .altitude_m = 685.8,
+            .temperature_k = 279.6,
+            .vertical_velocity_mps = 256.41
         };
 
         //initialize horizontal velocity using tilt and vertical velocity
